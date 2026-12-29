@@ -1,0 +1,22 @@
+{
+  "name": "kanon",
+  "description": "Junte o que a sua marca já decidiu em um arquivo que a IA lê: voz, mensagens, provas e proibições, cada regra com a fonte.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "homepage": "https://github.com/diegodcisaac/kanon",
+  "repository": "https://github.com/diegodcisaac/kanon",
+  "license": "MIT",
+  "keywords": [
+    "marca",
+    "tom-de-voz",
+    "branding",
+    "marketing",
+    "manual-de-marca",
+    "brand-voice",
+    "brand-guidelines",
+    "brand-md"
+  ]
+}
