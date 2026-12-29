@@ -1,47 +1,38 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
-  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Kanon and the line: What the AI may say for your brand, and where each rule came from. On the right, four cards, from firmest to weakest: binding, decided, observed and suggested">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Kanon and the line: The brand’s language rules in a single file, with the source of each one. On the right, four cards, from firmest to weakest: binding, decided, observed and suggested">
 </picture>
 
 # Kanon: brand rules with sources
 
-**Put what your brand has already decided into one file the AI reads: voice, messages, proof and limits, each rule with its source.**
+**Consolidate the brand's language rules in a single file, with voice, messages, proof, prohibitions and the source of each one, so that the AI writes within them.**
 
 [Versão em português](README.md)
 
-It is for people who write for a brand with help from AI: marketing teams, agencies, writers, business owners. You hand over the brand guide, the site, the posts and the meeting notes. The AI returns a `MARCA.md` that says how the brand speaks, what it can claim and what it never says, plus a page to show whoever approves it. *Marca* is Portuguese for brand.
+> **Language note.** The skill is written in Brazilian Portuguese and replies in the language you write in. The file keeps its section names in Portuguese. It was tested only in Portuguese. *Marca* is Portuguese for brand.
 
-The skill is written in Portuguese and answers in the language you write in. The file keeps its section names in Portuguese. We tested it only in Portuguese.
+Kanon serves people who write for a brand with AI support: marketing teams, agencies, writers and business owners. Send the brand guide, the site, the posts and the meeting notes. The AI extracts the rules, records the origin of each one and delivers two documents: `MARCA.md`, which guides the next texts, and a visual page for approval.
 
-## Why Kanon
-
-In ancient Greek, *kanṓn* was any straight rod. It was also the ruler used by masons and carpenters. The word later came to mean a rule or a standard. The link with brands is our reading: before you publish the text, hold the ruler against it.
-
-## Try it
-
-- "Build a MARCA.md from these documents: [files]"
-- "What are we allowed to promise? [site and sales material]"
-- "The AI doesn't write like my brand. Here are ten posts I like: [posts]"
-- "Update our MARCA.md: this has changed"
-
-Remove personal data, prices and anything confidential before you send it.
+Kanon is a skill, that is, a package of instructions that an AI agent follows to carry out a method.
 
 ## The four origins
 
-| Origin | Where it came from | What the AI does |
+The origin of a rule defines the authority it has.
+
+| Origin | Where it comes from | What the AI does |
 |---|---|---|
-| **norma** (binding) | Law, regulator, contract | Follows it. If a request goes against it, leaves that part out |
-| **decidida** (decided) | Someone in charge of the brand wrote it or said it | Follows it, or asks before going against it |
-| **observada** (observed) | A habit, with the count: "9 out of 12 posts" | Follows it unless asked otherwise |
-| **sugerida** (suggested) | A hunch. Nobody approved it | Only offers it |
+| **norma** (binding) | Law, regulator or contract | Complies. If the request goes against the rule, it does not write that part |
+| **decidida** (decided) | The person responsible for the brand wrote or stated it | Complies, or asks before going against it |
+| **observada** (observed) | A habit identified in the pieces, with the count: "9 out of 12 posts" | Follows it, unless asked otherwise |
+| **sugerida** (suggested) | An inference by the AI or by whoever assembled the file, without approval | Only offers it |
 
-The question that tells them apart: **who would win the argument if you broke the rule?**
+One question settles doubtful cases: **if the rule were broken, who would be right in the argument?**
 
-Proof has its own status: **liberada** (cleared), **com recorte** (cleared with a limit), **vencida** (expired) or **sem prova** (no proof). Whatever is cleared comes written as a ready sentence, with the limit inside it.
+Proof has its own classification: **liberada** (cleared), **com recorte** (cleared with a limit), **vencida** (expired) or **sem prova** (no proof). Proof that is cleared or cleared with a limit comes written as an advertising line, with the limit included.
 
-## See it work
+## Example
 
-The example is Pix, Brazil's instant payment system, built only from public pages by the Central Bank and two public news agencies. The Central Bank did not make, review or approve any of this.
+The example is Pix, Brazil's instant payment system, and uses only public pages from the Central Bank and two public news agencies. The Central Bank did not produce, review or approve this material.
 
 > **P3 · com recorte** "For individuals, transferring and paying with Pix in your own bank's app is free."
 > Always say: individuals, transferring and paying, in the app of the bank or payment institution that holds the account.
@@ -57,41 +48,52 @@ The example is Pix, Brazil's instant payment system, built only from public page
 </picture>
 
 - [The Pix MARCA.md](skills/kanon/exemplos/pix/MARCA.md), in Portuguese
-- [Where the sources disagreed, and how each case was settled](skills/kanon/exemplos/pix/leia-me.md), in Portuguese
-- [The whole page](skills/kanon/exemplos/pix/pagina.html): download it and open it in your browser
+- [Where the sources diverged and how each case was resolved](skills/kanon/exemplos/pix/leia-me.md), in Portuguese
+- [The full page](skills/kanon/exemplos/pix/pagina.html): download the file and open it in your browser
 
-## What you get
+## Deliverables
 
-1. The `MARCA.md`, a draft until someone at the brand approves it.
-2. The list of things the brand says today and cannot prove.
-3. Up to three conflicts between your documents, each as one short question.
-4. A page that lays it all out, if the AI can run code. It opens offline.
+1. The `MARCA.md`, kept as a draft until someone from the brand approves it.
+2. The list of claims the brand makes today and cannot prove.
+3. Up to three conflicts between the documents, each one phrased as a short question.
+4. A visual page with all the rules, when the AI can run code. The page opens offline.
 
-## What the tests showed
+## How to use it
 
-**A good AI already does almost all of this with a well-written request.** If you just want a quick file, ask for "a MARCA.md with voice, messages, proof and prohibitions, each rule with its source". In three of the four made-up brands we tested, that request came out ahead of the skill, on average, in blind comparisons. In the fourth, the skill came out ahead.
+Attach the documents and adapt one of these requests:
 
-The text written from the file did not get better either. In the first versions it got worse, too dry. After the fixes, it tied. The skill's file also looked slower to approve: 3.0 to 3.5 out of 5, against 3.8 to 4.5 for the simple requests.
+- "Build a MARCA.md from these documents: [files]"
+- "What are we allowed to promise? [site and sales material]"
+- "The AI doesn't write like my brand. Here are ten posts I like: [posts]"
+- "Update our MARCA.md: this has changed"
 
-What the skill adds: the same format every time, a checker, the page, and other skills being able to read it. On the last new brand it made up no rules at all, while the simple requests made up about three each. On the others, that advantage did not show. The numbers, the versions that lost and the limits are in [TESTES.md](TESTES.md), in Portuguese.
+Before you send the material, remove personal data, prices and confidential information.
 
-## What it does not do
+## Test results
 
-- **It does not create the brand.** Positioning, name, tagline and visual identity come first. Color, type and logo go in only if they already exist.
-- **It does not approve anything.** The file starts as a draft, and a person approves it.
-- **It does not guarantee the source is right.** It shows where it read each thing. Open it before an expensive decision.
-- **It does not give legal advice.**
+**A good AI model already does almost all of this with a well-written request.** If you need a quick file, ask for "a MARCA.md with voice, messages, proof and prohibitions, each rule with its source". In three of the four fictional brands in the tests, that request came out ahead of the skill, on average, in blind comparisons. In the fourth, the skill came out ahead.
+
+The text written from the file did not improve either. In the first versions it was worse, too dry. After the corrections, it tied. The skill's file seemed slower to approve: a score of 3.0 to 3.5, out of 5, against 3.8 to 4.5 for the simple requests.
+
+The skill adds a consistent format, a checker, the visual page and the ability for other skills to read the file. On the last new brand, it invented no rules, while the simple requests invented about three each. On the other brands, this advantage did not appear. The numbers, the versions that lost and the limits are in [TESTES.md](TESTES.md) (in Portuguese).
+
+## Limits
+
+- **Creating the brand is an earlier stage.** Positioning, name, tagline and visual identity must already exist. Colors, typography and logo enter the file only if they have been defined.
+- **Approval belongs to a person.** The file starts as a draft.
+- **The cited source may be wrong.** The skill shows where it read each item. Open the source before a high-cost decision.
+- **The result is not legal advice.**
 
 ## Installation
 
-### In the Claude app, no terminal
+### In the Claude app, without a terminal
 
-1. On this page, click **Code**, then **Download ZIP**, and unzip the file.
-2. Open the `skills` folder and zip the `kanon` folder inside it.
-3. In Claude, open **Plugins**, click **Add** and **Upload plugin**, and send the file. If your menu shows **Customize**, go to Skills, click **+**, **Create skill** and **Upload a skill**.
-4. Start a conversation and attach your brand documents.
+1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+2. Open the `skills` folder and compress the `kanon` folder inside it.
+3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
+4. Start a conversation and attach the brand's documents.
 
-Code execution must be turned on in settings. If the menu looks different, see the [official help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+Code execution must be enabled in the settings. If the menu differs, see the [official help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### In Claude Code
 
@@ -106,43 +108,47 @@ Code execution must be turned on in settings. If the menu looks different, see t
 npx skills add diegodcisaac/kanon -g
 ```
 
-Requires [Node.js](https://nodejs.org) 22.20 or newer. `-g` installs it for all your projects.
+Requires [Node.js](https://nodejs.org) 22.20 or later. The `-g` option installs the skill for all projects.
 
-## Check and draw it yourself
+## Checking and page, without AI
 
-Both programs use plain Python, 3.9 or newer, with nothing to install:
+The two programs require Python 3.9 or later, with no libraries to install:
 
 ```bash
 python3 skills/kanon/scripts/conferir.py MARCA.md
 python3 skills/kanon/scripts/pagina.py MARCA.md
 ```
 
-The first finds rules without a source, expired proof and repeated codes. The second builds the page. The full format is in [formato.md](skills/kanon/references/formato.md), in Portuguese.
+The first flags rules without a source, expired proof and repeated codes. The second generates the page. [formato.md](skills/kanon/references/formato.md) (in Portuguese) describes the complete format.
 
-## When to use something else
+## Related skills and standards
 
-| You want to | Use |
+| Goal | Resource |
 |---|---|
-| Gather your brand's writing rules, with sources | This one |
-| Choose the brand's themes and what it thinks about them | [Ethos](https://github.com/diegodcisaac/ethos) |
-| Know whether a number holds up | [Básanos](https://github.com/diegodcisaac/basanos) |
-| A broader standard, with strategy and visuals | [BRAND.md](https://github.com/caiopizzol/brand.md) |
-| A whole brand system, with production protocols | [Brand OS](https://github.com/Aletorresco/brand-os) |
-| The look of a site or app, for the AI | [DESIGN.md](https://github.com/google-labs-code/design.md) |
+| Consolidate the brand's writing rules, with the source | Kanon |
+| Define the brand's territories and its point of view in each one | [Ethos](https://github.com/diegodcisaac/ethos) |
+| Check whether a number holds up | [Básanos](https://github.com/diegodcisaac/basanos) |
+| Adopt a broader standard, with strategy and visual identity. The specification is in English | [BRAND.md](https://github.com/caiopizzol/brand.md) |
+| Adopt a complete brand system, with production protocols, in English | [Brand OS](https://github.com/Aletorresco/brand-os) |
+| Describe the look of a site or app to the AI | [DESIGN.md](https://github.com/google-labs-code/design.md) |
 
-Already have a BRAND.md? The skill [reads it and converts it](skills/kanon/references/brand-md.md).
+If you already have a BRAND.md, the skill [reads and converts the file](skills/kanon/references/brand-md.md).
+
+## Origin of the name
+
+In ancient Greek, *kanṓn* was any straight rod and also the ruler used by masons and carpenters. The word later came to designate a rule and a standard. Applying it to brands is our interpretation.
 
 ## Credits
 
-The idea came from [awesome-design-md](https://github.com/VoltAgent/awesome-design-md), which documents the look of websites in files the AI reads. The visual page was inspired by the [TypeUI](https://github.com/bergside/typeui) brand kit. Putting a source on each rule, and giving each kind of source a different weight, already existed. The people who did it first are in [CREDITOS.md](CREDITOS.md).
+The inspiration came from [awesome-design-md](https://github.com/VoltAgent/awesome-design-md), which documents the look of websites in files that the AI reads. The visual page is inspired by the [TypeUI](https://github.com/bergside/typeui) brand kit. Recording the source of each rule and giving a different weight to each type of source are practices that already existed. [CREDITOS.md](CREDITOS.md) (in Portuguese) indicates who adopted them first.
 
-Found a mistake? [Open an issue](https://github.com/diegodcisaac/kanon/issues). Changes are in the [version history](CHANGELOG.md).
+To report an error, [open an issue](https://github.com/diegodcisaac/kanon/issues). Changes are in the [version history](CHANGELOG.md).
 
 ## Author
 
 <img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, a brown bear with a small white flower by her ear">
 
-Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with help from Chocolat, the personal AI assistant in the banner.
+[Diego Isaac](https://diegoisaac.com.br) is a brand strategist who develops AI skills for strategy, branding and communication. Chocolat, the author's personal AI assistant, collaborated on the project and appears in the banner.
 
 ## License
 

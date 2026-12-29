@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Kanon e a frase: O que a IA pode dizer em nome da marca, e de onde veio cada regra. À direita, quatro cartões, do mais firme ao mais fraco: norma, decidida, observada e sugerida">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Kanon e a frase: As regras de linguagem da marca em um único arquivo, com a fonte de cada uma. À direita, quatro cartões, do mais firme ao mais fraco: norma, decidida, observada e sugerida">
 </picture>
 
 # Kanon: regras de marca com fonte
