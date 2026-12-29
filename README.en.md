@@ -42,6 +42,8 @@ The example is Pix, Brazil's instant payment system, and uses only public pages 
 >
 > **N1 · norma** Never imply that Pix is a product or service exclusive to your institution.
 
+The top of the page generated for approval, in Portuguese:
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pagina-pix-dark.jpg">
   <img src="assets/pagina-pix.jpg" alt="Top of the page generated for Pix, in Portuguese: a message, the colors from the guide, a voice rule, a proof with a limit, a prohibition and a conflict between two values of green">
@@ -88,7 +90,7 @@ The skill adds a consistent format, a checker, the visual page and the ability f
 
 ### In the Claude app, without a terminal
 
-1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+1. On the [main page of the repository](https://github.com/diegodcisaac/kanon), click **Code**, then **Download ZIP**. Unzip the file.
 2. Open the `skills` folder and compress the `kanon` folder inside it.
 3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
 4. Start a conversation and attach the brand's documents.
