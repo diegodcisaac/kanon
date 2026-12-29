@@ -16,14 +16,14 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
-# MARCA.md: a regra e de onde ela veio
+# MARCA.md: a regra e a sua origem
 
-Uma IA obedece com a mesma confiança ao que o dono da marca decidiu e ao que alguém chutou num slide. Seu trabalho é separar os dois. No arquivo que você entrega, cada regra mostra a origem, e a origem decide o peso.
+Uma IA segue com a mesma confiança a decisão do dono da marca e a suposição registrada em um slide. Sua função é separar as duas. No arquivo que você entrega, cada regra mostra a origem, e a origem define o peso.
 
-Quem vai ler são duas pessoas diferentes: alguém da marca, que precisa aprovar em dez minutos, e uma IA, que vai escrever sem poder perguntar. Frase curta e regra que se confere em um texto servem às duas.
+O arquivo tem dois leitores: alguém da marca, que precisa aprovar em dez minutos, e uma IA, que vai escrever sem poder perguntar. Frases curtas e regras verificáveis em um texto atendem aos dois.
 
 ## As quatro origens
 
@@ -92,9 +92,9 @@ Toda frase que afirma algo verificável sobre a marca ou o produto vai para **Pr
 | **vencida** | O dado foi superado, ou passou do prazo que a fonte deu |
 | **sem prova** | A marca diz, e ninguém mostrou de onde vem |
 
-Compare palavra por palavra. "Gratuito para quem paga" é menor do que "gratuito". "Usuários cadastrados" é diferente de "usuários no mês". Estar escrito no manual da marca prova que a marca diz, e não que é verdade: para número, superlativo ou promessa, procure quem mediu.
+Compare palavra por palavra. "Gratuito para quem paga" é menor do que "gratuito". "Usuários cadastrados" é diferente de "usuários no mês". O manual da marca comprova que ela faz a afirmação, mas não que a afirmação é verdadeira. Para número, superlativo ou promessa, procure quem mediu.
 
-**Escreva a frase pronta.** O que está entre aspas em Provas vai parar no anúncio. Ponha o limite dentro dela, em português de gente, e arredonde para baixo se o número exato travar a leitura: "Mais de 157 mil peças consertadas desde 2022", e não "157.500 peças (soma de jan/2022 a nov/2026)". O número exato vai em `Mede:`. Use `Diga junto:` para marcar o pedaço que não pode ser cortado.
+**Escreva a frase pronta.** O que está entre aspas em Provas vai parar no anúncio. Ponha o limite dentro dela, em português corrente, e arredonde para baixo se o número exato travar a leitura: "Mais de 157 mil peças consertadas desde 2022", e não "157.500 peças (soma de jan/2022 a nov/2026)". O número exato vai em `Mede:`. Use `Diga junto:` para marcar o pedaço que não pode ser cortado.
 
 **Não salve número ruim com ressalva.** Se a marca dizia "12 mil famílias" e isso soma quem já saiu, "12 mil cadastros, somando quem já saiu" continua enganando quem lê rápido. Ofereça o número que se defende sozinho e deixe o outro como **sem prova**.
 
@@ -142,7 +142,7 @@ Uma regra se escreve assim:
   - Exceção: texto todo em maiúsculas.
 ```
 
-**Tamanho:** até 1.500 palavras antes de "Fontes", com no máximo 12 regras de voz, 6 mensagens, 10 provas e 8 proibições. Com regra demais, as que importam somem no meio. Junte as parecidas e corte a que só repete bom português. Em "Em aberto", no máximo seis pontos: os que mudariam um texto desta semana. Cada coisa se diz em um lugar só: se a troca está em "Na prática", não repita a prova derrubada com outra explicação.
+**Tamanho:** até 1.500 palavras antes de "Fontes", com no máximo 12 regras de voz, 6 mensagens, 10 provas e 8 proibições. O excesso de regras esconde as que importam. Junte as parecidas e corte a que só repete bom português. Em "Em aberto", no máximo seis pontos: os que mudariam um texto desta semana. Cada coisa se diz em um lugar só: se a troca está em "Na prática", não repita a prova derrubada com outra explicação.
 
 **"Leia primeiro" é para quem vai escrever.** Diga em uma linha quem fala e como soa, com duas frases reais boas. Copie estas duas instruções: "As frases de Provas já trazem o limite: use inteiras ou encurte sem tirar o limite" e "Passou de `Conferir em:`, data sugerida por nós, a prova continua valendo: use com o mês e o ano e avise". Feche com o que não serve de modelo (o site com erro, o slide da consultoria, o e-mail do estagiário).
 
@@ -160,7 +160,7 @@ Uma regra se escreve assim:
 
 **A prova de uso.** Antes de entregar, escreva, só para testar, um post de apresentação da marca só com o que está no arquivo. Saiu seco, curto demais ou com cara de laudo? O defeito é do arquivo: falta texto em "Para imitar", ou as frases de Provas estão com ressalva de contrato. Arrume e jogue o post fora.
 
-Se der para rodar código, confira a estrutura com `python3 scripts/conferir.py /caminho/do/MARCA.md`, a partir da pasta desta skill. Ele acha regra sem fonte, fonte que ninguém usa, prova vencida e código repetido. Ele não sabe se a fonte diz aquilo mesmo. Isso é com você.
+Se der para rodar código, confira a estrutura com `python3 scripts/conferir.py /caminho/do/MARCA.md`, a partir da pasta desta skill. Ele acha regra sem fonte, fonte que ninguém usa, prova vencida e código repetido. Ele não verifica se a fonte sustenta a regra. Essa verificação cabe a você.
 
 ### 6. O visual, se houver
 
@@ -181,7 +181,7 @@ O arquivo vai inteiro. Se der para rodar código, entregue também a página, co
 
 Na conversa, só o que a pessoa precisa decidir, em até 150 palavras:
 
-1. Quantas regras saíram de cada origem. Se quase nada é **decidida**, diga: o que a marca tem é hábito, e não regra.
+1. Quantas regras saíram de cada origem. Se quase nada é **decidida**, diga: a marca tem hábitos e ainda não tem regras.
 2. As frases que ela usa hoje e que ficaram **sem prova** ou **vencidas**.
 3. Até três conflitos, do que mais pesa para o que menos pesa, cada um em uma pergunta que se responde com uma palavra.
 

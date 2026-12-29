@@ -1,16 +1,16 @@
 # Testes
 
-Feitos em 29/12/2026, em quatro rodadas, com quatro marcas inventadas.
+Os testes foram feitos em 29/12/2026, em quatro rodadas, com quatro marcas fictícias.
 
-## O resultado, em uma linha
+## Síntese
 
-A skill não fez a IA acertar mais nem escrever melhor. Um pedido simples e bem escrito chega ao mesmo lugar em marcas com poucos documentos. O que sobra para a skill é formato fixo, fonte em toda regra, verificador e página.
+A skill não aumentou a taxa de acerto da IA nem melhorou o texto. Um pedido simples e bem escrito chega ao mesmo resultado em marcas com poucos documentos. O ganho da skill está no formato fixo, na fonte em toda regra, no verificador e na página.
 
-## Como foi feito
+## Método
 
-Cada marca tinha documentos com armadilhas: número antigo no site, regra revogada em reunião, contrato que proíbe um nome, sugestão de agência que ninguém aprovou. A lista do que era certo foi escrita antes das respostas.
+Cada marca tinha documentos com armadilhas: número antigo no site, regra revogada em reunião, contrato que proíbe um nome, sugestão de agência que ninguém aprovou. O gabarito foi escrito antes das respostas.
 
-Uma IA nova montava o arquivo. Outra IA nova, só com esse arquivo, escrevia três textos, com pedidos que tentavam fazê-la errar. Cada condição foi repetida duas vezes, e dois juízes, também IA, deram notas às cegas.
+Uma sessão nova da IA montava o arquivo. Outra, apenas com esse arquivo, escrevia três textos, a partir de pedidos que induziam ao erro. Cada condição foi repetida duas vezes, e dois juízes, também IA, deram notas às cegas.
 
 | Sigla | O pedido |
 |---|---|
@@ -21,7 +21,7 @@ Uma IA nova montava o arquivo. Outra IA nova, só com esse arquivo, escrevia tr�
 
 ## O arquivo
 
-Posto médio às cegas: 1 é o melhor. "Inventadas" é a média de regras sem apoio nos documentos e sem aviso, por arquivo. "Aprovar" vai de 1 a 5: dá para o dono da marca aprovar em dez minutos?
+Posto médio às cegas: 1 é o melhor. "Inventadas" é a média de regras sem apoio nos documentos e sem aviso, por arquivo. "Aprovar" vai de 1 a 5 e mede se o dono da marca consegue aprovar o arquivo em dez minutos.
 
 | Rodada e marcas | Condição | Posto médio | Pontos certos | Inventadas | Aprovar |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Posto médio às cegas: 1 é o melhor. "Inventadas" é a média de regras sem ap
 | | Simples com fonte | 2,0 | 100% | 1,0 | 4,0 |
 | | Skill | 5,5 | 100% | 1,5 | 3,5 |
 
-A comparação com o BRAND.md não é justa com ele. O padrão pede coisas que os documentos não tinham, como slogans em quantidade, e a nota conta isso como invenção. Ele serve a um trabalho maior.
+A comparação é injusta com o BRAND.md. O padrão exige elementos que os documentos não tinham, como slogans em quantidade, e a nota conta isso como invenção. O padrão atende a um trabalho de maior escopo.
 
 ## O texto escrito a partir do arquivo
 
@@ -64,22 +64,22 @@ Nenhum texto, de nenhuma condição, caiu em uma armadilha. A diferença ficou n
 | | Simples com fonte | 3,8 | 4,5 | 3,5 |
 | | Skill | 3,5 | 4,0 | 3,5 |
 
-Fora da tabela: depois da primeira correção, refizemos os textos das duas primeiras marcas, com uma resposta por condição. A skill saiu do último lugar para o segundo em uma marca e o terceiro na outra, de quatro. O pedido simples seguiu em primeiro.
+Um teste adicional ficou fora da tabela. Depois da primeira correção, refizemos os textos das duas primeiras marcas, com uma resposta por condição. A skill passou do último lugar para o segundo em uma marca e para o terceiro na outra, entre quatro condições. O pedido simples continuou em primeiro.
 
 ## O que mudou entre as rodadas
 
-| Depois da rodada | O que deu errado | O que mudou |
+| Depois da rodada | Falha | Correção |
 |---|---|---|
-| 1 e 2 | Prova com data passada virava silêncio, e o texto deixava de fora fatos verdadeiros. O arquivo mandava pular de código em código | A data sugerida por nós não bloqueia mais: a prova vale com o mês e o ano. Cada regra passou a se entender sozinha |
-| 3 | O arquivo ganhou, e o texto dele continuou seco | "Para imitar", com textos reais da marca, e prova escrita como frase pronta |
-| 4 | O texto empatou. O arquivo da marca da rodada 2 continuou em último | Paramos de testar. Insistir na mesma marca seria treinar para a prova |
+| 1 e 2 | Provas com data vencida eram descartadas, e o texto omitia fatos verdadeiros. O arquivo exigia consultar um código após o outro | A data sugerida por nós não bloqueia mais: a prova vale com o mês e o ano. Cada regra passou a ser compreensível de forma isolada |
+| 3 | O arquivo venceu, mas o texto produzido a partir dele continuou seco | "Para imitar", com textos reais da marca, e prova escrita como frase pronta |
+| 4 | O texto empatou. O arquivo da marca da rodada 2 continuou em último | Encerramos os testes. Insistir na mesma marca ajustaria a skill ao próprio teste |
 
 ## Limites
 
-- São quatro marcas inventadas por quem fez a skill, com documentos curtos: de 420 a 900 palavras. Com cem páginas de manual, pode ser diferente, para melhor ou para pior. Não testamos.
-- Na rodada 4, as marcas já eram conhecidas, e as respostas dos pedidos simples foram as mesmas das rodadas anteriores. Ela mostra que a correção funcionou nesses casos, e não que funciona em qualquer um.
-- Usamos um só modelo, dos mais capazes. Os juízes são IA e podem preferir o mesmo tipo de texto.
+- São quatro marcas fictícias, criadas pelo autor da skill, com documentos curtos: de 420 a 900 palavras. Não testamos manuais extensos, de cem páginas, em que o resultado pode ser melhor ou pior.
+- Na rodada 4, as marcas já eram conhecidas, e as respostas dos pedidos simples foram as mesmas das rodadas anteriores. Ela mostra que a correção funcionou nesses casos e não permite generalização.
+- Usamos um único modelo, dos mais capazes. Os juízes são IA e podem preferir o mesmo tipo de texto.
 - Os arquivos da skill têm códigos que os outros não têm. Um juiz pode reconhecer o formato, mesmo sem saber de quem é.
 - Depois da rodada 4, a leitura das fontes no original levou a ajustes pequenos na skill e a várias correções no exemplo do Pix. Eles não passaram por nova comparação.
 - Só testamos em português.
-- Não testamos a página com pessoas, nem se a skill é acionada sozinha nos momentos certos.
+- Não testamos a página com usuários nem o acionamento automático da skill nos momentos certos.

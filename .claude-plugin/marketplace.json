@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Junte o que a sua marca já decidiu em um arquivo que a IA lê: voz, mensagens, provas e proibições, cada regra com a fonte.",
-    "version": "0.1.0"
+    "description": "Consolide em um único arquivo as regras de linguagem da marca: voz, mensagens, provas e proibições, com a fonte de cada uma.",
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "kanon",
       "source": "./",
-      "description": "Junte o que a sua marca já decidiu em um arquivo que a IA lê: voz, mensagens, provas e proibições, cada regra com a fonte.",
-      "version": "0.1.0",
+      "description": "Consolide em um único arquivo as regras de linguagem da marca: voz, mensagens, provas e proibições, com a fonte de cada uma.",
+      "version": "0.1.1",
       "author": {
         "name": "Diego Isaac"
       },
